@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "135340384569",
+    "firebase_url": "https://railway-c8909-default-rtdb.firebaseio.com",
+    "project_id": "railway-c8909",
+    "storage_bucket": "railway-c8909.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135340384569:android:882b8aaaf0646f7ec3c8e8",
+        "android_client_info": {
+          "package_name": "com.example.smartrailway"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAttjYxx4Eq_C3H-weDJsCxK4LLpCVeK7w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

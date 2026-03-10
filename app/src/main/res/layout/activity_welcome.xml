@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1B1B1B">
+
+    <!-- Gold top bar -->
+    <View
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:background="#C8922A"
+        android:layout_alignParentTop="true"/>
+
+    <!-- Gold bottom bar -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:background="#C8922A"
+        android:layout_alignParentBottom="true"/>
+
+    <!-- Top left corner -->
+    <View
+        android:layout_width="30dp"
+        android:layout_height="2dp"
+        android:background="#C8922A"
+        android:alpha="0.4"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="22dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"/>
+    <View
+        android:layout_width="2dp"
+        android:layout_height="30dp"
+        android:background="#C8922A"
+        android:alpha="0.4"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="22dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"/>
+
+    <!-- Top right corner -->
+    <View
+        android:layout_width="30dp"
+        android:layout_height="2dp"
+        android:background="#C8922A"
+        android:alpha="0.4"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="22dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"/>
+    <View
+        android:layout_width="2dp"
+        android:layout_height="30dp"
+        android:background="#C8922A"
+        android:alpha="0.4"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="22dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"/>
+
+    <!-- Bottom left corner -->
+    <View
+        android:layout_width="30dp"
+        android:layout_height="2dp"
+        android:background="#C8922A"
+        android:alpha="0.4"
+        android:layout_marginStart="20dp"
+        android:layout_marginBottom="22dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"/>
+    <View
+        android:layout_width="2dp"
+        android:layout_height="30dp"
+        android:background="#C8922A"
+        android:alpha="0.4"
+        android:layout_marginStart="20dp"
+        android:layout_marginBottom="22dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"/>
+
+    <!-- Bottom right corner -->
+    <View
+        android:layout_width="30dp"
+        android:layout_height="2dp"
+        android:background="#C8922A"
+        android:alpha="0.4"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="22dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"/>
+    <View
+        android:layout_width="2dp"
+        android:layout_height="30dp"
+        android:background="#C8922A"
+        android:alpha="0.4"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="22dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"/>
+
+    <!-- Center content -->
+    <LinearLayout
+        android:id="@+id/centerContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_centerInParent="true"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp">
+
+        <!-- Small top label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="INDIAN RAILWAYS"
+            android:textColor="#C8922A"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.3"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Top ornament -->
+        <LinearLayout
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#C8922A"
+                android:alpha="0.4"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  ◆  "
+                android:textColor="#C8922A"
+                android:textSize="10sp"/>
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#C8922A"
+                android:alpha="0.4"/>
+        </LinearLayout>
+
+        <!-- Logo -->
+        <ImageView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/splash_logo"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Bottom ornament -->
+        <LinearLayout
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#C8922A"
+                android:alpha="0.4"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  ◆  "
+                android:textColor="#C8922A"
+                android:textSize="10sp"/>
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#C8922A"
+                android:alpha="0.4"/>
+        </LinearLayout>
+
+        <!-- App name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AutoRailGate"
+            android:textColor="#F5F0E8"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Tagline -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Smart Barrier Control System"
+            android:textColor="#C8922A"
+            android:textSize="12sp"
+            android:letterSpacing="0.1"
+            android:gravity="center"
+            android:layout_marginBottom="48dp"/>
+
+        <!-- Login Button -->
+        <Button
+            android:id="@+id/loginButton"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="LOGIN AS STATION MASTER"
+            android:textColor="#1B1B1B"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.1"
+            android:backgroundTint="#C8922A"
+            android:stateListAnimator="@null"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Guest button -->
+        <Button
+            android:id="@+id/guestButton"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="CONTINUE AS GUEST"
+            android:textColor="#C8922A"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.1"
+            android:backgroundTint="#2C2C2C"
+            android:stateListAnimator="@null"/>
+
+    </LinearLayout>
+
+    <!-- Version -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SMARTRAILWAY v1.0"
+        android:textColor="#333333"
+        android:textSize="8sp"
+        android:letterSpacing="0.2"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"/>
+
+</RelativeLayout>
